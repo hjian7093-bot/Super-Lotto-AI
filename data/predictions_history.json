@@ -1,6 +1,312 @@
 {
   "predictions_history": [
     {
+      "prediction_date": "2026-12-09",
+      "target_period": "26141",
+      "actual_result": {
+        "period": "26141",
+        "front_balls": [
+          "01",
+          "02",
+          "06",
+          "18",
+          "34"
+        ],
+        "back_balls": [
+          "08",
+          "11"
+        ],
+        "date": "2026-12-09"
+      },
+      "models": [
+        {
+          "model_id": "deepseek-chat",
+          "model_name": "DeepSeek V3",
+          "requested_model": "deepseek-chat",
+          "response_model": "deepseek-flash",
+          "validation_status": "passed",
+          "predictions": [
+            {
+              "candidate_id": "1-04",
+              "group_id": 1,
+              "front_balls": [
+                "06",
+                "17",
+                "24",
+                "29",
+                "32"
+              ],
+              "back_balls": [
+                "01",
+                "09"
+              ],
+              "strategy": "增强型热号追随者",
+              "description": "06热度30、调整分30.0；区间1-2-2；后区01-09近20期3次",
+              "hit_result": {
+                "front_hits": [
+                  "06"
+                ],
+                "front_hit_count": 1,
+                "back_hits": [],
+                "back_hit_count": 0,
+                "total_hits": 1
+              }
+            },
+            {
+              "candidate_id": "2-08",
+              "group_id": 2,
+              "front_balls": [
+                "07",
+                "14",
+                "21",
+                "22",
+                "34"
+              ],
+              "back_balls": [
+                "07",
+                "11"
+              ],
+              "strategy": "增强型冷号逆向者",
+              "description": "07遗漏10期；奇偶2:3、大小3:2；尾数4种；后区07-11",
+              "hit_result": {
+                "front_hits": [
+                  "34"
+                ],
+                "front_hit_count": 1,
+                "back_hits": [
+                  "11"
+                ],
+                "back_hit_count": 1,
+                "total_hits": 2
+              }
+            },
+            {
+              "candidate_id": "3-05",
+              "group_id": 3,
+              "front_balls": [
+                "03",
+                "04",
+                "08",
+                "19",
+                "26"
+              ],
+              "back_balls": [
+                "01",
+                "02"
+              ],
+              "strategy": "增强型平衡策略师",
+              "description": "奇偶2:3、大小2:3；和值60、连号1对；区间3-1-1；后区01-02",
+              "hit_result": {
+                "front_hits": [],
+                "front_hit_count": 0,
+                "back_hits": [],
+                "back_hit_count": 0,
+                "total_hits": 0
+              }
+            },
+            {
+              "candidate_id": "4-05",
+              "group_id": 4,
+              "front_balls": [
+                "03",
+                "04",
+                "12",
+                "17",
+                "27"
+              ],
+              "back_balls": [
+                "01",
+                "10"
+              ],
+              "strategy": "增强型周期理论家",
+              "description": "03趋势+5.0、周期分+25.0；后区01-10、平均空期4.0期",
+              "hit_result": {
+                "front_hits": [],
+                "front_hit_count": 0,
+                "back_hits": [],
+                "back_hit_count": 0,
+                "total_hits": 0
+              }
+            },
+            {
+              "candidate_id": "5-06",
+              "group_id": 5,
+              "front_balls": [
+                "01",
+                "12",
+                "17",
+                "21",
+                "26"
+              ],
+              "back_balls": [
+                "01",
+                "09"
+              ],
+              "strategy": "增强型综合决策者",
+              "description": "01综合54.6；奇偶3:2、大小2:3；和值77；后区01-09",
+              "hit_result": {
+                "front_hits": [
+                  "01"
+                ],
+                "front_hit_count": 1,
+                "back_hits": [],
+                "back_hit_count": 0,
+                "total_hits": 1
+              }
+            }
+          ],
+          "target_period": "26141",
+          "prediction_date": "2026-12-09",
+          "best_group": 2,
+          "best_hit_count": 2
+        },
+        {
+          "model_id": "deepseek-reasoner",
+          "model_name": "DeepSeek R1",
+          "requested_model": "deepseek-reasoner",
+          "response_model": "deepseek-flash",
+          "validation_status": "passed",
+          "predictions": [
+            {
+              "candidate_id": "1-02",
+              "group_id": 1,
+              "front_balls": [
+                "06",
+                "17",
+                "19",
+                "29",
+                "32"
+              ],
+              "back_balls": [
+                "01",
+                "09"
+              ],
+              "strategy": "增强型热号追随者",
+              "description": "06热度30、调整分30.0；区间1-2-2；后区01-09近20期3次",
+              "hit_result": {
+                "front_hits": [
+                  "06"
+                ],
+                "front_hit_count": 1,
+                "back_hits": [],
+                "back_hit_count": 0,
+                "total_hits": 1
+              }
+            },
+            {
+              "candidate_id": "2-01",
+              "group_id": 2,
+              "front_balls": [
+                "07",
+                "14",
+                "21",
+                "22",
+                "23"
+              ],
+              "back_balls": [
+                "07",
+                "11"
+              ],
+              "strategy": "增强型冷号逆向者",
+              "description": "07遗漏10期；奇偶3:2、大小3:2；尾数5种；后区07-11",
+              "hit_result": {
+                "front_hits": [],
+                "front_hit_count": 0,
+                "back_hits": [
+                  "11"
+                ],
+                "back_hit_count": 1,
+                "total_hits": 1
+              }
+            },
+            {
+              "candidate_id": "3-02",
+              "group_id": 3,
+              "front_balls": [
+                "03",
+                "04",
+                "08",
+                "22",
+                "33"
+              ],
+              "back_balls": [
+                "01",
+                "02"
+              ],
+              "strategy": "增强型平衡策略师",
+              "description": "奇偶2:3、大小2:3；和值70、连号1对；区间3-1-1；后区01-02",
+              "hit_result": {
+                "front_hits": [],
+                "front_hit_count": 0,
+                "back_hits": [],
+                "back_hit_count": 0,
+                "total_hits": 0
+              }
+            },
+            {
+              "candidate_id": "4-08",
+              "group_id": 4,
+              "front_balls": [
+                "02",
+                "04",
+                "12",
+                "17",
+                "27"
+              ],
+              "back_balls": [
+                "01",
+                "10"
+              ],
+              "strategy": "增强型周期理论家",
+              "description": "02趋势+0.0、周期分+20.0；后区01-10、平均空期4.0期",
+              "hit_result": {
+                "front_hits": [
+                  "02"
+                ],
+                "front_hit_count": 1,
+                "back_hits": [],
+                "back_hit_count": 0,
+                "total_hits": 1
+              }
+            },
+            {
+              "candidate_id": "5-07",
+              "group_id": 5,
+              "front_balls": [
+                "01",
+                "08",
+                "17",
+                "21",
+                "26"
+              ],
+              "back_balls": [
+                "01",
+                "09"
+              ],
+              "strategy": "增强型综合决策者",
+              "description": "01综合54.6；奇偶3:2、大小2:3；和值73；后区01-09",
+              "hit_result": {
+                "front_hits": [
+                  "01"
+                ],
+                "front_hit_count": 1,
+                "back_hits": [],
+                "back_hit_count": 0,
+                "total_hits": 1
+              }
+            }
+          ],
+          "target_period": "26141",
+          "prediction_date": "2026-12-09",
+          "best_group": 1,
+          "best_hit_count": 1
+        }
+      ],
+      "generated_at": "2026-12-09T10:59:48+00:00",
+      "generator_version": "4.1",
+      "input_fingerprint": "1ee63c6cfb9b6dec5109004f80a27094ddd1c3676350403a55b12ed207eb0f9c"
+    },
+    {
       "prediction_date": "2026-12-07",
       "target_period": "26140",
       "actual_result": {

@@ -1,9 +1,9 @@
 {
-  "prediction_date": "2026-12-09",
-  "target_period": "26141",
-  "generated_at": "2026-12-09T10:59:48+00:00",
+  "prediction_date": "2026-12-12",
+  "target_period": "26142",
+  "generated_at": "2026-12-11T14:48:39+00:00",
   "generator_version": "4.1",
-  "input_fingerprint": "1ee63c6cfb9b6dec5109004f80a27094ddd1c3676350403a55b12ed207eb0f9c",
+  "input_fingerprint": "948cec2dace2f32df327a83a8ad92e0d5b0dbe3cbc63237bd0c54a6bd2d790f7",
   "status": "complete",
   "failures": [],
   "models": [
@@ -15,38 +15,38 @@
       "validation_status": "passed",
       "predictions": [
         {
-          "candidate_id": "1-04",
+          "candidate_id": "1-07",
           "group_id": 1,
           "front_balls": [
-            "06",
+            "12",
+            "13",
             "17",
-            "24",
             "29",
             "32"
           ],
           "back_balls": [
-            "01",
+            "06",
             "09"
           ],
           "strategy": "增强型热号追随者",
-          "description": "06热度30、调整分30.0；区间1-2-2；后区01-09近20期3次"
+          "description": "12热度25、调整分25.0；区间1-2-2；后区06-09近20期5次"
         },
         {
-          "candidate_id": "2-08",
+          "candidate_id": "2-03",
           "group_id": 2,
           "front_balls": [
-            "07",
             "14",
+            "16",
             "21",
             "22",
-            "34"
+            "23"
           ],
           "back_balls": [
             "07",
-            "11"
+            "10"
           ],
           "strategy": "增强型冷号逆向者",
-          "description": "07遗漏10期；奇偶2:3、大小3:2；尾数4种；后区07-11"
+          "description": "14遗漏12期；奇偶2:3、大小3:2；尾数5种；后区07-10"
         },
         {
           "candidate_id": "3-05",
@@ -59,49 +59,49 @@
             "26"
           ],
           "back_balls": [
-            "01",
-            "02"
+            "02",
+            "05"
           ],
           "strategy": "增强型平衡策略师",
-          "description": "奇偶2:3、大小2:3；和值60、连号1对；区间3-1-1；后区01-02"
+          "description": "奇偶2:3、大小2:3；和值60、连号1对；区间3-1-1；后区02-05"
         },
         {
           "candidate_id": "4-05",
           "group_id": 4,
           "front_balls": [
-            "03",
-            "04",
-            "12",
+            "01",
+            "06",
             "17",
-            "27"
+            "27",
+            "34"
           ],
           "back_balls": [
             "01",
-            "10"
+            "06"
           ],
           "strategy": "增强型周期理论家",
-          "description": "03趋势+5.0、周期分+25.0；后区01-10、平均空期4.0期"
+          "description": "01趋势+25.0、周期分+45.0；后区01-06、平均空期4.0期"
         },
         {
-          "candidate_id": "5-06",
+          "candidate_id": "5-05",
           "group_id": 5,
           "front_balls": [
-            "01",
-            "12",
+            "06",
+            "10",
             "17",
             "21",
             "26"
           ],
           "back_balls": [
-            "01",
+            "07",
             "09"
           ],
           "strategy": "增强型综合决策者",
-          "description": "01综合54.6；奇偶3:2、大小2:3；和值77；后区01-09"
+          "description": "06综合60.7；奇偶2:3、大小2:3；和值80；后区07-09"
         }
       ],
-      "target_period": "26141",
-      "prediction_date": "2026-12-09"
+      "target_period": "26142",
+      "prediction_date": "2026-12-12"
     },
     {
       "model_id": "deepseek-reasoner",
@@ -111,21 +111,21 @@
       "validation_status": "passed",
       "predictions": [
         {
-          "candidate_id": "1-02",
+          "candidate_id": "1-07",
           "group_id": 1,
           "front_balls": [
-            "06",
+            "12",
+            "13",
             "17",
-            "19",
             "29",
             "32"
           ],
           "back_balls": [
-            "01",
+            "06",
             "09"
           ],
           "strategy": "增强型热号追随者",
-          "description": "06热度30、调整分30.0；区间1-2-2；后区01-09近20期3次"
+          "description": "12热度25、调整分25.0；区间1-2-2；后区06-09近20期5次"
         },
         {
           "candidate_id": "2-01",
@@ -139,65 +139,65 @@
           ],
           "back_balls": [
             "07",
-            "11"
+            "10"
           ],
           "strategy": "增强型冷号逆向者",
-          "description": "07遗漏10期；奇偶3:2、大小3:2；尾数5种；后区07-11"
+          "description": "07遗漏11期；奇偶3:2、大小3:2；尾数5种；后区07-10"
         },
         {
-          "candidate_id": "3-02",
+          "candidate_id": "3-05",
           "group_id": 3,
           "front_balls": [
             "03",
             "04",
             "08",
-            "22",
-            "33"
-          ],
-          "back_balls": [
-            "01",
-            "02"
-          ],
-          "strategy": "增强型平衡策略师",
-          "description": "奇偶2:3、大小2:3；和值70、连号1对；区间3-1-1；后区01-02"
-        },
-        {
-          "candidate_id": "4-08",
-          "group_id": 4,
-          "front_balls": [
-            "02",
-            "04",
-            "12",
-            "17",
-            "27"
-          ],
-          "back_balls": [
-            "01",
-            "10"
-          ],
-          "strategy": "增强型周期理论家",
-          "description": "02趋势+0.0、周期分+20.0；后区01-10、平均空期4.0期"
-        },
-        {
-          "candidate_id": "5-07",
-          "group_id": 5,
-          "front_balls": [
-            "01",
-            "08",
-            "17",
-            "21",
+            "19",
             "26"
           ],
           "back_balls": [
+            "02",
+            "05"
+          ],
+          "strategy": "增强型平衡策略师",
+          "description": "奇偶2:3、大小2:3；和值60、连号1对；区间3-1-1；后区02-05"
+        },
+        {
+          "candidate_id": "4-05",
+          "group_id": 4,
+          "front_balls": [
             "01",
+            "06",
+            "17",
+            "27",
+            "34"
+          ],
+          "back_balls": [
+            "01",
+            "06"
+          ],
+          "strategy": "增强型周期理论家",
+          "description": "01趋势+25.0、周期分+45.0；后区01-06、平均空期4.0期"
+        },
+        {
+          "candidate_id": "5-04",
+          "group_id": 5,
+          "front_balls": [
+            "02",
+            "06",
+            "17",
+            "18",
+            "21"
+          ],
+          "back_balls": [
+            "07",
             "09"
           ],
           "strategy": "增强型综合决策者",
-          "description": "01综合54.6；奇偶3:2、大小2:3；和值73；后区01-09"
+          "description": "02综合49.7；奇偶2:3、大小2:3；和值64；后区07-09"
         }
       ],
-      "target_period": "26141",
-      "prediction_date": "2026-12-09"
+      "target_period": "26142",
+      "prediction_date": "2026-12-12"
     }
   ]
 }
